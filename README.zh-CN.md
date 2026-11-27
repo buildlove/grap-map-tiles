@@ -3,6 +3,8 @@
 ![node](https://img.shields.io/badge/node-%3E%3D12-brightgreen.svg)
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
 
+[English](./README.md) | **简体中文**
+
 由于很多时候需要在封闭的环境下使用地图底图，写了一个**按需爬取在线地图瓦片、并以静态服务方式提供底图**的简单程序。浏览器（Leaflet）请求瓦片 → 本地有则直接返回，没有则自动排队下载，下载完成立刻显示并缓存到本地。
 
 > 默认瓦片源为**高德地图**（国内网络可达），通过 URL 模板可一键切换 OpenStreetMap / ArcGIS 等任意瓦片服务（见「配置说明」）。
